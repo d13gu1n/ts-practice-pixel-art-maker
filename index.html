@@ -1,11 +1,59 @@
 <!DOCTYPE html>
     <head>
-        <!-- TODO: Add CSS here, using the <style></style> tag -->
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            html, body {
+                height: auto;
+            }
+            body {
+                background: #fff;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+            }
+            .opts {
+                padding: 20px;
+                margin-bottom: 20px;
+                display: flex;
+                align-items: center;
+            }
+            .btn, .clr, .sz {
+                height: 30px;
+                padding: 0 20px;
+            }
+            .clr {
+                width: 100px;
+                margin: 0 40px;
+            }
+            .grid {
+                --sz: 4;
+                background: #000;
+                width: 100vh;
+                height: 85vh;
+                display: grid;
+                grid-template-columns: repeat(var(--sz), 1fr);
+                grid-template-rows: repeat(var(--sz), 1fr);
+                gap: 3px;
+                padding: 3px;
+            }
+            .cell {
+                background: #393939;
+                border-radius: 2px;
+            }
+        </style>
     </head>
     <body>
-        This is HTML<br /><br />
-        Look at the console
-        <!-- TODO: Add TS scripts here, using the src property -->
-        <script src="src/index.ts"></script>
+        <div class="opts">
+            <button class="btn">Reset</button>
+            <input type="color" value="#ffa500" class="clr">
+            <input type="number" value="20" class="sz">
+        </div>
+        <div class="grid"></div>
+        <script defer src="src/index.ts"></script>
     </body>
 </html>
