@@ -19,7 +19,6 @@ function createGrid(): void {
         cell.classList.add("cell");
         cell.addEventListener("mouseenter", () => paintCell(cell));
         cell.addEventListener("mousedown", () => clickCell(cell));
-        gCont.appendChild(cell);
     }
 }
 
